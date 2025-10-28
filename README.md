@@ -1,2 +1,2 @@
-# megaeth-interaction
-Test repo created for MegaETH interaction and GitHub activity.
+# MegaETH Test Repo
+This repo is created to practice GitHub interaction for MegaETH.
